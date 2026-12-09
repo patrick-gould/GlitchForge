@@ -14,9 +14,9 @@ ISA simulator -> Hardware simulator -> fault injection
 
  GlitchForge has a simple, linear flow: 
  
- - ISA simulation (see Garrison [README](./Garrison_README.md)) to find target instructions for a given attack model.
- - [Hardware simulation](https://github.com/patrick-gould/neorv32) to find timings for those instructions. Also, see [GHDL](https://github.com/ghdl/ghdl) to install the RTL simulator needed by the Neorv32 project. We used version **6.0** for GlitchForge.
- - [Clock fault injection](https://github.com/patrick-gould/chipwhisperer) to test the derived timings. We used ChipWhisperer's software toolchain and the ChipWhisper Husky hardware. This will 
+ - ISA simulation (see [Garrison](./GlitchForge-Garrision) to find target instructions for a given attack model.
+ - [Hardware simulation](./neorv32) to find timings for those instructions. Also, see [GHDL](https://github.com/ghdl/ghdl) to install the RTL simulator needed by the Neorv32 project. We used version **6.0** for GlitchForge.
+ - [Clock fault injection](chipwhisperer) to test the derived timings. We used ChipWhisperer's software toolchain and the ChipWhisper Husky hardware. This will 
 
 The above links are to the *exact* versions used during testing for this implementation, including scripts and source code added for testing. The latest versions should still work, however, be cautious that some configurations may change (listed below).
 
