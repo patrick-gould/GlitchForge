@@ -1,0 +1,6 @@
+[submodule "chipwhisperer"]
+	path = chipwhisperer
+	url = https://github.com/patrick-gould/chipwhisperer.git
+[submodule "neorv32"]
+	path = neorv32
+	url = https://github.com/patrick-gould/neorv32.git
