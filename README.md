@@ -12,7 +12,7 @@ ISA simulator -> Hardware simulator -> fault injection
 
  GlitchForge has a simple linear flow: 
  
- - ISA simulation (Garrison, which you may find a copy of in this repo) to find target instructions for a given attack model.
+ - ISA simulation (see Garrison [README](./Garrison_README.md) to find target instructions for a given attack model.
  - [Hardware simulation](https://github.com/patrick-gould/neorv32) to find timings for those instructions. Also, see [GHDL](https://github.com/ghdl/ghdl). We used version **6.0**.
  - [Clock fault injection](https://github.com/patrick-gould/chipwhisperer) to test the derived timings.
 
