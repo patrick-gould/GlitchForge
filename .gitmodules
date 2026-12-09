@@ -4,3 +4,6 @@
 [submodule "neorv32"]
 	path = neorv32
 	url = https://github.com/patrick-gould/neorv32.git
+[submodule "GlitchForge-Garrison"]
+	path = GlitchForge-Garrison
+	url = https://github.com/patrick-gould/GlitchForge-Garrison.git
