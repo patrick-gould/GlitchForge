@@ -54,6 +54,7 @@ We will use the VerifyPIN0 program as an example
   - Connect the Husky to the CW313, connect the ICE40 to the CW313, and finally connect the Husky to your computer via USB.
   - cd ChipWhisperer/
   - jupyter notebook 
-    - This will start a server and should open your default browser to http://localhost:8888/tree, it should be in the root ChipWhisperer directory. 
-  - Select OSU-DEMO-VerifyPIN.ipynb and step though the cells of the notebook using shift-enter.
+    - This will start a server and should open your default browser to http://localhost:8888/tree, it should be in the root ChipWhisperer directory.
+    - We caution users from trying to run these notebooks in something like VS Code as the default configuration for the server has a password feature enabled that does not play well outside a normal browser.
+  - Select, for example, OSU-DEMO-VerifyPIN.ipynb and step through the cells of the notebook using shift-enter.
     - The notebook sweeps a range, going from lowest to highest, centered at a given cycle.
