@@ -1,6 +1,6 @@
 *GlitchForge* is an implementation of an end-to-end fault injection (FI) pipeline.
 
-To compile the needed binaries, you will need a RISCV compiler. We compiled these binaries on a machine running MacOS and used [xPack](https://xpack-dev-tools.github.io/riscv-none-elf-gcc-xpack/) to install the compiler toolchain. If that does not work, we suggest looking at the [GNU RISCV repo](https://github.com/riscv-collab/riscv-gnu-toolchain). There you will find installation instructions for all major operating systems there. 
+To compile the needed binaries, you will need a RISCV compiler. We compiled these binaries on a machine running MacOS and used [xPack](https://xpack-dev-tools.github.io/riscv-none-elf-gcc-xpack/) to install the compiler toolchain. If that does not work, we suggest looking at the [GNU RISCV repo](https://github.com/riscv-collab/riscv-gnu-toolchain). You should find well maintained installation instructions for all major operating systems there.
 
 Last we have precompiled versions for our tests in the relevant directories. E.g., Neorv32/sw/examples/verifyPIN0/main.elf
 
